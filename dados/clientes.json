@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nome": "José da Silva",
+        "telefone": "61 988887777"
+    },
+    {
+        "id": 2,
+        "nome": "Maria Fulana",
+        "telefone": "61 9 77776666"
+    },
+    {
+        "id": 3,
+        "nome": "Guilherme Medeiros",
+        "telefone": "61 911112222"
+    }
+]
